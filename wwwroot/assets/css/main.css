@@ -1,0 +1,404 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+header .headTop {
+  width: 100%;
+  justify-content: center;
+  display: flex;
+}
+header .headTop .container {
+  width: 70%;
+  display: flex;
+  justify-content: space-between;
+}
+header .headTop .container .menu nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+header .headTop .container .menu nav ul li {
+  font-family: "Jost";
+  font-size: 12px;
+}
+header .headTop .container .contact {
+  display: flex;
+  gap: 15px;
+}
+header .headTop .container .contact .about {
+  display: flex;
+  gap: 15px;
+}
+header .headTop .container .contact .about p {
+  font-size: 12px;
+  font-family: "Jost";
+}
+header .headTop .container .contact .icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+header .headTop .container .contact .icons i {
+  font-size: 10px;
+}
+header .headButtom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 0;
+}
+header .headButtom .container {
+  width: 80%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+header .headButtom .container .logo {
+  width: 13%;
+}
+header .headButtom .container .logo img {
+  width: 100%;
+}
+header .headButtom .container .menu nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+header .headButtom .container .menu nav ul li {
+  font-family: "Jost";
+}
+header .headButtom .container .icons {
+  display: flex;
+  gap: 15px;
+}
+header .headButtom .container .icons i {
+  font-size: 18px;
+}
+
+#hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://preview.colorlib.com/theme/capitalshop/assets/img/hero/h1_hero2.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+#hero header {
+  width: 100%;
+  display: flex;
+  background-color: black;
+  padding: 8px 0;
+}
+#hero header .container {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+}
+#hero header .container p {
+  color: white;
+  font-family: "Jost";
+  font-size: 14px;
+}
+#hero header .container p span {
+  color: rgb(255, 234, 0);
+  font-family: "Jost";
+  font-size: 14px;
+}
+#hero .containers {
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+#hero .containers .info {
+  width: 40%;
+  text-align: center;
+  margin-right: 20px;
+}
+#hero .containers .info p {
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 60px;
+  font-family: "Clicker Script";
+  color: red;
+}
+#hero .containers .info h2 {
+  font-size: 55px;
+  font-weight: 500;
+  line-height: 72px;
+  font-family: "Jost";
+}
+#hero .containers .info span {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 29px;
+  font-family: "Jost";
+  color: rgb(116, 112, 107);
+}
+#hero .containers .info .button {
+  padding: 35px 0;
+}
+#hero .containers .info .button button {
+  padding: 10px 30px;
+  background-color: black;
+  color: white;
+  font-family: "Joost";
+  border: none;
+  cursor: pointer;
+}
+#hero .containers .info .button :hover {
+  background-color: transparent;
+  border: 1px solid black;
+  color: black;
+}
+
+#fashion {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+#fashion .container {
+  width: 90%;
+  display: flex;
+  gap: 20px;
+  padding: 35px 0;
+}
+#fashion .container .card .photo {
+  width: 100%;
+  position: relative;
+}
+#fashion .container .card .photo img {
+  width: 100%;
+}
+#fashion .container .card .photo .info {
+  text-align: center;
+  position: absolute;
+  bottom: 30px;
+  color: rgb(178, 218, 21);
+  left: 30%;
+}
+#fashion .container .card .photo .info span {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+#trending {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+#trending .container {
+  width: 90%;
+}
+#trending .container .head {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+#trending .container .head .container {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid grey;
+  align-items: center;
+}
+#trending .container .head .container .logo h2 {
+  font-family: "Jost";
+  font-size: 34px;
+  font-weight: 500;
+}
+#trending .container .head .container .menu nav ul {
+  display: flex;
+  gap: 20px;
+}
+#trending .container .head .container .menu nav ul li {
+  list-style: none;
+  font-family: "Jost";
+}
+#trending .container .head .container .menu nav :hover {
+  border-bottom: 1px solid red;
+}
+#trending .container .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  text-align: center;
+}
+#trending .container .cards .card {
+  width: 23%;
+}
+#trending .container .cards .card .photo {
+  width: 100%;
+}
+#trending .container .cards .card .photo img {
+  width: 100%;
+}
+#trending .container .cards .card .info {
+  padding: 15px 0;
+}
+#trending .container .cards .card .info p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  font-family: "Jost";
+  cursor: pointer;
+  padding: 20px 0;
+}
+#trending .container .cards .card .info span {
+  padding: 30px 8px;
+  font-size: 16px;
+  font-family: "Jost";
+  cursor: pointer;
+}
+#trending .container .cards .card .info .oldP {
+  text-decoration: line-through;
+  color: rgb(206, 189, 156);
+}
+#trending .container .cards .card p:hover {
+  color: red;
+}
+
+#customer {
+  width: 100%;
+  height: 60vh;
+  background-color: rgb(243, 234, 216);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#customer .container {
+  width: 50%;
+}
+#customer .container .info {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#customer .container .info h2 {
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 41px;
+  font-family: "Jost";
+  padding: 35px 0;
+}
+#customer .container .info p {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 33px;
+  font-family: "Jost";
+}
+#customer .container .info .user {
+  width: 30%;
+  display: flex;
+  gap: 20px;
+  padding: 25px 0;
+}
+#customer .container .info .user .info p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  font-family: "Jost";
+}
+#customer .container .info .user .info span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+  font-family: "Jost";
+  color: rgb(116, 112, 107);
+}
+
+#latest {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(246, 246, 246);
+}
+#latest .container {
+  width: 90%;
+  text-align: center;
+  padding: 40px 0;
+}
+#latest .container .head {
+  padding: 35px 0;
+}
+#latest .container .head h2 {
+  font-family: "Jost";
+  font-size: 34px;
+  font-weight: 500;
+}
+#latest .container .cards {
+  display: flex;
+  gap: 20px;
+}
+#latest .container .cards .card {
+  width: 30%;
+}
+#latest .container .cards .card .photo {
+  width: 100%;
+}
+#latest .container .cards .card .photo img {
+  width: 100%;
+}
+#latest .container .cards .card .info {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+  padding: 20px 0;
+}
+#latest .container .cards .card .info span {
+  font-family: "Jost";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: rgb(116, 112, 107);
+}
+#latest .container .cards .card .info h3 {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 31px;
+  font-family: "Jost";
+}
+#latest .container .cards .card .info p {
+  cursor: pointer;
+  font-family: "Jost";
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 2px solid black;
+}
+#latest .container .cards .card h3:hover {
+  color: red;
+}
+
+footer {
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+footer .container p {
+  color: rgb(187, 185, 181);
+}
+footer .container p span {
+  color: red;
+}
+footer .container p i {
+  color: red;
+}

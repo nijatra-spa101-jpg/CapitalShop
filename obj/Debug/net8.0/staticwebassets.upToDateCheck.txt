@@ -1,0 +1,16 @@
+wwwroot\assets\css\main.css
+wwwroot\assets\images\blog1.jpg
+wwwroot\assets\images\blog2.jpg
+wwwroot\assets\images\blog3.jpg
+wwwroot\assets\images\founder-img.png
+wwwroot\assets\images\items1.jpg
+wwwroot\assets\images\items2.jpg
+wwwroot\assets\images\items3.jpg
+wwwroot\assets\images\latest1.jpg
+wwwroot\assets\images\latest2.jpg
+wwwroot\assets\images\latest3.jpg
+wwwroot\assets\images\latest4.jpg
+wwwroot\assets\images\logo (3).png
+wwwroot\assets\js\main.js
+wwwroot\assets\scss\main.scss
+wwwroot\assets\scss\pages\_index.scss

@@ -1,0 +1,156 @@
+﻿@using CapitalShop.Models
+@model List<Product>
+    <main>
+        <section id="hero">
+            <div class="head">
+                <header>
+                    <div class="container">
+                        <p>Sale Up To 50% Biggest Discounts. Hurry! Limited Perriod Offer <span> Shop Now</span></p>
+                    </div>
+                </header>
+            </div>
+            <div class="containers">
+                <div class="info">
+                    <p>Fashion Sale</p>
+                    <h2>Minimal Menz Style</h2>
+                    <span>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea, ullam explicabo. Provident ea eligendi laborum?</span>
+                    <div class="button">
+                        <button>SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="fashion">
+            <div class="container">
+                <div class="card">
+                    <div class="photo">
+                        <img src="~/assets/images/items1.jpg" alt="">
+                        <div class="info">
+                            <span>Man's Fashion</span>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="~/assets/images/items2.jpg" alt="">
+                        <div class="info">
+                            <span>Women's Fashion</span>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="~/assets/images/items3.jpg" alt="">
+                        <div class="info">
+                            <span>Baby Fashion</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="trending">
+            <div class="container">
+                <div class="head">
+                    <div class="container">
+                        <div class="logo">
+                            <h2>Trending This Week</h2>
+                        </div>
+                        <div class="menu">
+                            <nav>
+                                <ul>
+                                    <li>Men</li>
+                                    <li>Women</li>
+                                    <li>Baby</li>
+                                    <li>Fashion</li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+                <div class="cards">
+                @foreach (var item in Model)
+                {
+                    <div class="card">
+                        <div class="photo">
+                            <img src="~/assets/images/@item.Image" alt="">
+                        </div>
+                        <div class="info">
+                            <p>@item.Name</p>
+
+                            <span>@item.Description</span>
+                            <span class="oldP">@item.Price</span>
+
+                        </div>
+                    </div>
+                }
+
+                    
+                  
+
+                </div>
+            </div>
+        </section>
+        <section id="customer">
+            <div class="container">
+                <div class="info">
+                    <h2>Customer Testimonial</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto debitis modi at error dolor officia perferendis maiores? Accusamus sequi fugit eveniet reprehenderit harum non!</p>
+                    <div class="user">
+                        <div class="photo">
+                            <img src="~/assets/images/founder-img.png" alt="">
+                        </div>
+                        <div class="info">
+                            <p>Petey Cruiser</p>
+                            <span>Designer and Colorlib</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="latest">
+            <div class="container">
+                <div class="head">
+                    <h2>Latest News</h2>
+                </div>
+                <div class="cards">
+                    <div class="card">
+                        <div class="photo">
+                            <img src="~/assets/images/blog1.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <span>Fashion Tips</span>
+                            <h3>What Curling Irons Are The Best Ones</h3>
+                            <span>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus..</span>
+                            <p>Read More</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="photo">
+                            <img src="~/assets/images/blog2.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <span>Fashion Tips</span>
+                            <h3>Vogue's Ultimate Guide To Autumn/ Winter 2019 Shoes</h3>
+                            <span>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus..</span>
+                            <p>Read More</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="photo">
+                            <img src="~/assets/images/blog3.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <span>Fashion Tips</span>
+                            <h3>What Curling Irons Are The Best Ones</h3>
+                            <span>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus..</span>
+                            <p>Read More</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+ 
